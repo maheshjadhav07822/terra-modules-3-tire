@@ -1,6 +1,7 @@
 resource "aws_security_group" "web-sg" {
   name = web-sg
   description = "to attach with webserver"
+  vpc_id = var.vpc-id
   ingress  {
     from_port=22
     to_port=22
@@ -27,6 +28,7 @@ resource "aws_security_group" "web-sg" {
 resource "aws_security_group" "app-sg" {
   name = app-sg
   description = "to attach with appserver"
+  vpc_id = var.vpc-id
   ingress  {
     from_port=22
     to_port=22
@@ -52,6 +54,7 @@ resource "aws_security_group" "app-sg" {
 resource "aws_security_group" "db-sg" {
   name = db-sg
   description = "to attach with dbserver"
+  vpc_id = var.vpc-id
   ingress  {
     from_port=22
     to_port=22
@@ -72,4 +75,15 @@ resource "aws_security_group" "db-sg" {
     protocol = "-1"
     cidr_blocks = "0.0.0.0/0"
   } 
+}
+output "web-sg-id" {
+  value=aws_security_group.web-sg.id
+}
+
+output "app-sg-id" {
+  value = aws_security_group.app-sg.id
+}
+
+output "db-sg-id" {
+  value = aws_security_group.db-sg.id
 }
