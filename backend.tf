@@ -8,7 +8,7 @@ terraform {
       source  = "hashicorp/tls"
       version = "~> 4.0"
     }
-    local = {
+    local = { 
       source  = "hashicorp/local"
       version = "~> 2.0"
     }
