@@ -12,6 +12,6 @@ skip_final_snapshot = true
 }
 
 output "end-point" {
-    value = aws_db_instance.my-rds.endpoint
+    value = aws_db_instance.my-rds.endpoint 
   
 }
