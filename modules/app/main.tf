@@ -7,4 +7,4 @@ resource "aws_instance" "appserver" {
   tags={
     Name="appserver"
   }
-}
+} 
