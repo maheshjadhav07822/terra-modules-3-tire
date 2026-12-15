@@ -9,7 +9,7 @@ module "vpc" {
   web_cidr = var.web_cidr
   db_cidr = var.db_cidr
   app_cidr = var.app_cidr
-  web-az=var.app-az
+  web-az=var.app-az 
   app-az = var.app-az
   db-az = var.db-az
 }
