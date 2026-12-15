@@ -3,7 +3,7 @@ variable "my-region" {
 }
 
 variable "vpc_cidr" { 
-  
+   
 }
 variable "cidr_block" {}
 variable "web_cidr" {}
