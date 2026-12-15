@@ -4,7 +4,7 @@ resource "aws_vpc" "myvpc" {
     tags = {
       Name = "custom-vpc"
     }
-
+ 
 }
 #to create websubnet
 resource "aws_subnet" "web-subnet" {
